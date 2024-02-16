@@ -4,7 +4,6 @@
 
 ## Olika PBI:er som vi kommit fram till
 
-* Som en friluftsmänniska vill jag lätt kunna hitta väderinformationen för platsen där jag är.
 * Som en äventyrlig pensionär vill jag ha tydliga gränssnitt så att jag kan se informationen på sidan.
 * Som en friluftsmänniska vill jag lätt kunna hitta väderinformationen för platsen där jag är.
 * Som en person som reser mycket vill jag kunna söka på platser och få veta det aktuella vädret.
