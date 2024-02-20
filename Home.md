@@ -10,3 +10,4 @@
 * Som en person som tycker om att planera vill jag kunna se väderprognosen för flera dagar.
 * Som en soldyrkare vill jag kunna spara mina favoritplatser för att snabbt kunna se hur vädret kommer att vara.
 * Som en kritiker vill jag lätt kunna hitta kontaktuppgifter till företaget så att jag kan förmedla mina åsikter. 
+* Som person med funktionsvariation vill jag ha tydlig navigering så att jag lätt orientera mig.
